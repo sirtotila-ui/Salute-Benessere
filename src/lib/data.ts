@@ -1,4 +1,4 @@
-export type Category = "alimentazione" | "sonno" | "mente" | "fitness";
+export type Category = "alimentazione" | "sonno" | "mente" | "fitness" | "energia";
 
 export interface Article {
   id: string;
@@ -51,81 +51,39 @@ export const categories: {
 export const articles: Article[] = [
   {
     id: "1",
-    title: "I 7 superfood da integrare nella dieta mediterranea",
+    title: "Vi capita mai di svegliarvi già stanchi, anche se avete dormito otto ore?",
     excerpt:
-      "Avocado, salmone, noci e altri alimenti ricchi di nutrienti che supportano il benessere cardiovascolare e il sistema immunitario.",
-    category: "alimentazione",
-    date: "18 giugno 2026",
+      "Superati i 40 anni, non è insolito sentire che le batterie si scaricano molto più velocemente. Spesso diamo la colpa all'età o allo stress, ma la verità è che il nostro metabolismo cellulare rallenta e fatica a trasformare il cibo in energia pronta all'uso. Non si tratta di pigrizia, è solo il corpo che chiede un piccolo aiuto per ritrovare il suo ritmo naturale. Bastano piccoli accorgimenti: un po' di movimento al mattino, meno zuccheri raffinati e i giusti micronutrienti per svegliare i mitocondri, le nostre centrali energetiche personali. Meritate di vivere le vostre giornate con la grinta di un tempo, senza quel costante senso di pesantezza che vi accompagna dal caffè della mattina fino a sera.",
+    category: "energia",
+    date: "20 giugno 2026",
     readTime: "5 min",
-    image:
-      "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&q=80",
-    amazonLink: "https://www.amazon.it/dp/B08EXAMPLE1?tag=salutebenessere-21",
-    amazonProduct: "Libro: Alimentazione Mediterranea",
+    image: "/images/stanchezza-mattutina.png",
+    amazonLink: "https://amzn.to/4vpzP8m",
+    amazonProduct: "Coenzima Q10 e Magnesio",
   },
   {
     id: "2",
-    title: "Come migliorare la qualità del sonno in 10 semplici passi",
+    title: "Quel fastidioso clic alle ginocchia quando scendete dal letto",
     excerpt:
-      "Routine serali, ambiente ottimale e abitudini scientificamente validate per un riposo rigenerante ogni notte.",
-    category: "sonno",
-    date: "15 giugno 2026",
-    readTime: "7 min",
-    image:
-      "https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=800&q=80",
-    amazonLink: "https://www.amazon.it/dp/B08EXAMPLE2?tag=salutebenessere-21",
-    amazonProduct: "Mascherina per il sonno in seta",
+      "Alzarsi la mattina dovrebbe essere il momento del carico e della freschezza, eppure per molti di noi inizia con una sfilza di piccoli dolori. Le articolazioni, col passare degli anni, perdono la loro naturale idratazione. Il liquido sinoviale diminuisce e la cartilagine si assottiglia, facendoci sentire arrugginiti. Ma non dobbiamo rassegnarci a convivere con il fastidio. Nutrire le articolazioni dall'interno è possibile ed è il primo passo per mantenere la flessibilità e proteggere la nostra libertà di movimento, che sia per una passeggiata o per giocare con i nipoti. Curare le cartilagini oggi significa garantire la nostra indipendenza di domani.",
+    category: "fitness",
+    date: "18 giugno 2026",
+    readTime: "5 min",
+    image: "/images/articolazioni-ginocchia.png",
+    amazonLink: "https://amzn.to/4w3Qiin",
+    amazonProduct: "Glucosamina, Condroitina e Collagene",
   },
   {
     id: "3",
-    title: "Mindfulness: una guida pratica per ridurre lo stress quotidiano",
+    title: "Se le ore piccole sono diventate un incubo a occhi aperti",
     excerpt:
-      "Tecniche di meditazione accessibili a tutti per gestire ansia e tensione nel ritmo frenetico della vita moderna.",
-    category: "mente",
-    date: "12 giugno 2026",
-    readTime: "6 min",
-    image:
-      "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80",
-    amazonLink: "https://www.amazon.it/dp/B08EXAMPLE3?tag=salutebenessere-21",
-    amazonProduct: "Cuscino da meditazione zafu",
-  },
-  {
-    id: "4",
-    title: "Allenamento a casa: programma completo senza attrezzi",
-    excerpt:
-      "Un piano di esercizi efficace per tonificare il corpo e migliorare la resistenza cardiovascolare comodamente da casa.",
-    category: "fitness",
-    date: "10 giugno 2026",
-    readTime: "8 min",
-    image:
-      "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=800&q=80",
-    amazonLink: "https://www.amazon.it/dp/B08EXAMPLE4?tag=salutebenessere-21",
-    amazonProduct: "Tappetino yoga antiscivolo",
-  },
-  {
-    id: "5",
-    title: "Idratazione: quanta acqua bere davvero ogni giorno?",
-    excerpt:
-      "Sfatiamo i miti sull'idratazione e scopriamo come adattare l'assunzione di liquidi al proprio stile di vita.",
-    category: "alimentazione",
-    date: "8 giugno 2026",
-    readTime: "4 min",
-    image:
-      "https://images.unsplash.com/photo-1548839140-5a941f221e28?w=800&q=80",
-    amazonLink: "https://www.amazon.it/dp/B08EXAMPLE5?tag=salutebenessere-21",
-    amazonProduct: "Borraccia termica in acciaio",
-  },
-  {
-    id: "6",
-    title: "Il potere del riposo pomeridiano: pro e contro del power nap",
-    excerpt:
-      "Quando un breve sonno diurno fa bene e quando invece può compromettere il ciclo sonno-veglia notturno.",
+      "C'è stato un tempo in cui dormire otto ore di fila era la norma. Oggi invece vi capita di svegliarvi nel cuore della notte, magari sempre alla stessa ora, con i pensieri che corrono veloci? Dopo i 50 anni, la produzione di melatonina diminuisce fisiologicamente. Questo altera il ritmo circadiano, rendendo il sonno leggero e frammentato. Il riposo non è un lusso, è la medicina più potente che abbiamo per riparare il cervello e il cuore. Creare una routine serale rilassante e supportare il corpo con estratti naturali può davvero fare la differenza tra il sopravvivere alla giornata e il viverla appieno.",
     category: "sonno",
-    date: "5 giugno 2026",
-    readTime: "5 min",
-    image:
-      "https://images.unsplash.com/photo-1520206183501-b80df61043c2?w=800&q=80",
-    amazonLink: "https://www.amazon.it/dp/B08EXAMPLE6?tag=salutebenessere-21",
-    amazonProduct: "Tappi per le orecchie riutilizzabili",
+    date: "15 giugno 2026",
+    readTime: "6 min",
+    image: "/images/articolo-sonno.png",
+    amazonLink: "https://amzn.to/44p4JSs",
+    amazonProduct: "Melatonina con Camomilla e Lavanda",
   },
 ];
 
@@ -138,5 +96,6 @@ export function getArticlesByCategory(category: Category) {
 }
 
 export function getCategoryName(slug: Category): string {
+  if (slug === "energia") return "Energia";
   return categories.find((c) => c.slug === slug)?.name ?? slug;
 }

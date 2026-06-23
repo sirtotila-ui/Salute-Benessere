@@ -53,13 +53,16 @@ export default function ArticleCard({ article, featured = false }: ArticleCardPr
         </p>
 
         <div className="mt-4 border-t border-gray-100 pt-4">
-          <p className="mb-2 text-xs text-gray-400">Prodotto consigliato</p>
+          <p className="mb-2 text-xs text-gray-400">
+            Prodotto consigliato: {article.amazonProduct}
+          </p>
           <a
             href={article.amazonLink}
             target="_blank"
             rel="noopener noreferrer sponsored"
-            className="inline-flex items-center gap-2 text-sm font-medium text-cobalt transition-colors hover:text-cobalt-dark"
+            className="inline-flex items-center justify-center gap-2 rounded-full bg-cobalt px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-cobalt-dark"
           >
+            Acquista su Amazon
             <svg
               className="h-4 w-4"
               fill="none"
@@ -73,7 +76,6 @@ export default function ArticleCard({ article, featured = false }: ArticleCardPr
                 d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
               />
             </svg>
-            {article.amazonProduct}
           </a>
         </div>
       </div>

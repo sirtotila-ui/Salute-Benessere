@@ -2,8 +2,6 @@ import ArticleCard from "@/components/ArticleCard";
 import { articles } from "@/lib/data";
 
 export default function ArticlesGrid() {
-  const [featured, ...rest] = articles;
-
   return (
     <section id="articoli" className="bg-white py-16 sm:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
@@ -22,8 +20,7 @@ export default function ArticlesGrid() {
         </div>
 
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          <ArticleCard article={featured} featured />
-          {rest.map((article) => (
+          {articles.map((article) => (
             <ArticleCard key={article.id} article={article} />
           ))}
         </div>

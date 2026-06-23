@@ -22,7 +22,7 @@ export default function Hero() {
           </div>
 
           <h1 className="font-serif text-4xl font-bold tracking-tight sm:text-5xl lg:text-6xl">
-            Salute Benessere
+            Salute e Benessere
           </h1>
 
           <p className="mt-4 text-lg text-blue-100 sm:text-xl">
@@ -48,22 +48,6 @@ export default function Hero() {
               Iscriviti alla newsletter
             </Link>
           </div>
-        </div>
-      </div>
-
-      <div className="relative border-t border-white/10 bg-white/5">
-        <div className="mx-auto grid max-w-6xl grid-cols-2 gap-px sm:grid-cols-4">
-          {[
-            { value: "500+", label: "Articoli pubblicati" },
-            { value: "50K+", label: "Lettori mensili" },
-            { value: "4", label: "Aree tematiche" },
-            { value: "100%", label: "Contenuti verificati" },
-          ].map((stat) => (
-            <div key={stat.label} className="px-4 py-6 text-center">
-              <p className="font-serif text-2xl font-bold sm:text-3xl">{stat.value}</p>
-              <p className="mt-1 text-xs text-blue-200 sm:text-sm">{stat.label}</p>
-            </div>
-          ))}
         </div>
       </div>
     </section>
